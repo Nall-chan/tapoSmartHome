@@ -144,21 +144,16 @@ namespace TpLink
                     'DISPLAY_TYPE'  => 0,
                     'OPTIONS'       => [
                         [
-                            'ColorDisplay'       => -1,
-                            'ContentColorDisplay'=> -1,
                             'Value'              => false,
                             'Caption'            => 'OK',
                             'IconActive'         => false,
                             'IconValue'          => '',
                             'ColorActive'        => true,
                             'ColorValue'         => -1,
-                            'Color'              => -1,
                             'ContentColorActive' => false,
-                            'ContentColor'       => -1
+                            'ContentColorValue'  => -1
                         ],
                         [
-                            'ColorDisplay'       => 16711680,
-                            'ContentColorDisplay'=> -1,
                             'Value'              => true,
                             'Caption'            => 'Alarm',
                             'IconActive'         => true,
@@ -167,8 +162,6 @@ namespace TpLink
                             'ColorValue'         => 16711680,
                             'ContentColorActive' => false,
                             'ContentColorValue'  => -1,
-                            'Color'              => -1,
-                            'ContentColor'       => -1
                         ]
                     ],
                     'PREVIEW_STYLE' => 1,
@@ -195,21 +188,16 @@ namespace TpLink
                     'DISPLAY_TYPE'  => 0,
                     'OPTIONS'       => [
                         [
-                            'ColorDisplay'       => -1,
-                            'ContentColorDisplay'=> -1,
                             'Value'              => false,
                             'Caption'            => 'OK',
                             'IconActive'         => false,
                             'IconValue'          => '',
                             'ColorActive'        => true,
                             'ColorValue'         => -1,
-                            'Color'              => -1,
                             'ContentColorActive' => false,
-                            'ContentColor'       => -1
+                            'ContentColorValue'  => -1
                         ],
                         [
-                            'ColorDisplay'       => 16711680,
-                            'ContentColorDisplay'=> -1,
                             'Value'              => true,
                             'Caption'            => 'Alarm',
                             'IconActive'         => true,
@@ -217,9 +205,7 @@ namespace TpLink
                             'ColorActive'        => true,
                             'ColorValue'         => 16711680,
                             'ContentColorActive' => false,
-                            'ContentColorValue'  => -1,
-                            'Color'              => -1,
-                            'ContentColor'       => -1
+                            'ContentColorValue'  => -1
                         ]
                     ],
                     'PREVIEW_STYLE' => 1,
@@ -529,20 +515,24 @@ namespace TpLink
                     'PERCENTAGE'            => false,
                     'OPTIONS'               => [
                         [
-                            'Value'      => false,
-                            'Caption'    => 'OK',
-                            'IconActive' => false,
-                            'IconValue'  => '',
-                            'ColorActive'=> true,
-                            'ColorValue' => -1
+                            'Value'              => false,
+                            'Caption'            => 'OK',
+                            'IconActive'         => false,
+                            'IconValue'          => '',
+                            'ColorActive'        => true,
+                            'ColorValue'         => -1,
+                            'ContentColorActive' => false,
+                            'ContentColorValue'  => -1
                         ],
                         [
-                            'Value'      => true,
-                            'Caption'    => 'Low battery',
-                            'IconActive' => false,
-                            'IconValue'  => '',
-                            'ColorActive'=> true,
-                            'ColorValue' => 16711680
+                            'Value'              => true,
+                            'Caption'            => 'Low battery',
+                            'IconActive'         => false,
+                            'IconValue'          => '',
+                            'ColorActive'        => true,
+                            'ColorValue'         => 16711680,
+                            'ContentColorActive' => false,
+                            'ContentColorValue'  => -1
                         ]
                     ],
                     'PREFIX'                => '',
@@ -641,20 +631,24 @@ namespace TpLink
                     PRESENTATION   => VARIABLE_PRESENTATION_VALUE_PRESENTATION,
                     'OPTIONS'      => [
                         [
-                            'Value'       => false,
-                            'Caption'     => 'Closed',
-                            'IconActive'  => true,
-                            'IconValue'   => 'window-left-closed-right-closed',
-                            'ColorActive' => true,
-                            'ColorValue'  => -1
+                            'Value'              => false,
+                            'Caption'            => 'Closed',
+                            'IconActive'         => true,
+                            'IconValue'          => 'window-left-closed-right-closed',
+                            'ColorActive'        => true,
+                            'ColorValue'         => -1,
+                            'ContentColorActive' => false,
+                            'ContentColorValue'  => -1
                         ],
                         [
-                            'Value'       => true,
-                            'Caption'     => 'Opened',
-                            'IconActive'  => true,
-                            'IconValue'   => 'window-left-open-right-open',
-                            'ColorActive' => true,
-                            'ColorValue'  => 0x0000ff
+                            'Value'              => true,
+                            'Caption'            => 'Opened',
+                            'IconActive'         => true,
+                            'IconValue'          => 'window-left-open-right-open',
+                            'ColorActive'        => true,
+                            'ColorValue'         => 0x0000ff,
+                            'ContentColorActive' => false,
+                            'ContentColorValue'  => -1
                         ]
 
                     ]
@@ -678,20 +672,24 @@ namespace TpLink
                     PRESENTATION   => VARIABLE_PRESENTATION_VALUE_PRESENTATION,
                     'OPTIONS'      => [
                         [
-                            'Value'       => false,
-                            'Caption'     => 'No motion',
-                            'IconActive'  => false,
-                            'IconValue'   => '',
-                            'ColorActive' => true,
-                            'ColorValue'  => -1
+                            'Value'              => false,
+                            'Caption'            => 'No motion',
+                            'IconActive'         => false,
+                            'IconValue'          => '',
+                            'ColorActive'        => true,
+                            'ColorValue'         => -1,
+                            'ContentColorActive' => false,
+                            'ContentColorValue'  => -1
                         ],
                         [
-                            'Value'       => true,
-                            'Caption'     => 'Motion detected',
-                            'IconActive'  => false,
-                            'IconValue'   => '',
-                            'ColorActive' => true,
-                            'ColorValue'  => 0x0000ff
+                            'Value'              => true,
+                            'Caption'            => 'Motion detected',
+                            'IconActive'         => false,
+                            'IconValue'          => '',
+                            'ColorActive'        => true,
+                            'ColorValue'         => 0x0000ff,
+                            'ContentColorActive' => false,
+                            'ContentColorValue'  => -1
                         ]
                     ]
                 ],
@@ -717,20 +715,24 @@ namespace TpLink
                     PRESENTATION   => VARIABLE_PRESENTATION_VALUE_PRESENTATION,
                     'OPTIONS'      => [
                         [
-                            'Value'       => false,
-                            'Caption'     => 'Dry',
-                            'IconActive'  => false,
-                            'IconValue'   => '',
-                            'ColorActive' => true,
-                            'ColorValue'  => -1
+                            'Value'              => false,
+                            'Caption'            => 'Dry',
+                            'IconActive'         => false,
+                            'IconValue'          => '',
+                            'ColorActive'        => true,
+                            'ColorValue'         => -1,
+                            'ContentColorActive' => false,
+                            'ContentColorValue'  => -1
                         ],
                         [
-                            'Value'       => true,
-                            'Caption'     => 'Leak detected',
-                            'IconActive'  => false,
-                            'IconValue'   => '',
-                            'ColorActive' => true,
-                            'ColorValue'  => 0xff0000
+                            'Value'              => true,
+                            'Caption'            => 'Leak detected',
+                            'IconActive'         => false,
+                            'IconValue'          => '',
+                            'ColorActive'        => true,
+                            'ColorValue'         => 0xff0000,
+                            'ContentColorActive' => false,
+                            'ContentColorValue'  => -1
                         ]
                     ]
                 ],
@@ -744,20 +746,24 @@ namespace TpLink
                     PRESENTATION   => VARIABLE_PRESENTATION_VALUE_PRESENTATION,
                     'OPTIONS'      => [
                         [
-                            'Value'       => false,
-                            'Caption'     => 'OK',
-                            'IconActive'  => false,
-                            'IconValue'   => '',
-                            'ColorActive' => true,
-                            'ColorValue'  => -1
+                            'Value'              => false,
+                            'Caption'            => 'OK',
+                            'IconActive'         => false,
+                            'IconValue'          => '',
+                            'ColorActive'        => true,
+                            'ColorValue'         => -1,
+                            'ContentColorActive' => false,
+                            'ContentColorValue'  => -1
                         ],
                         [
-                            'Value'       => true,
-                            'Caption'     => 'Alarm',
-                            'IconActive'  => false,
-                            'IconValue'   => '',
-                            'ColorActive' => true,
-                            'ColorValue'  => 0xff0000
+                            'Value'              => true,
+                            'Caption'            => 'Alarm',
+                            'IconActive'         => false,
+                            'IconValue'          => '',
+                            'ColorActive'        => true,
+                            'ColorValue'         => 0xff0000,
+                            'ContentColorActive' => false,
+                            'ContentColorValue'  => -1
                         ]
                     ]
                 ],
