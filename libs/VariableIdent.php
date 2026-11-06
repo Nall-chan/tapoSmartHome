@@ -466,7 +466,6 @@ namespace TpLink
                     'INTERVALS_ACTIVE'    => false,
                     'MAX'                 => 100,
                     'MIN'                 => 0,
-                    'MULTILINE'           => false,
                     'PERCENTAGE'          => true,
                     'PREFIX'              => '',
                     'SUFFIX'              => ' %',
@@ -506,12 +505,7 @@ namespace TpLink
                 IPSVarType        => VARIABLETYPE_BOOLEAN,
                 IPSVarPresentation=> [
                     PRESENTATION            => VARIABLE_PRESENTATION_VALUE_PRESENTATION,
-                    'MIN'                   => 0,
-                    'DIGITS'                => 0,
-                    'MULTILINE'             => false,
                     'ICON'                  => 'Battery',
-                    'INTERVALS_ACTIVE'      => true,
-                    'MAX'                   => 1,
                     'PERCENTAGE'            => false,
                     'OPTIONS'               => [
                         [
@@ -548,7 +542,6 @@ namespace TpLink
                     PRESENTATION       => VARIABLE_PRESENTATION_VALUE_PRESENTATION,
                     'MIN'              => 0,
                     'DIGITS'           => 0,
-                    'MULTILINE'        => false,
                     'ICON'             => 'Battery',
                     'MAX'              => 100,
                     'INTERVALS'        => [],

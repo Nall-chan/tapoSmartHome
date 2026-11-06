@@ -10,7 +10,7 @@ declare(strict_types=1);
  * @copyright     2024-2026 Michael Tröger
  * @license       Custom Non-Commercial Share-Alike License (see LICENSE)
  *
- * @version       2.23
+ * @version       2.24
  */
 
 namespace {

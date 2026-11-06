@@ -14,7 +14,7 @@ namespace {
  * @copyright     2024-2026 Michael Tröger
  * @license       Custom Non-Commercial Share-Alike License (see LICENSE)
  *
- * @version       2.23
+ * @version       2.24
  */
 
 namespace TpLink\Api
@@ -609,7 +609,6 @@ namespace TpLink\Components
                     'INTERVALS_ACTIVE'            => false,
                     'MAX'                         => 100,
                     'MIN'                         => 0,
-                    'MULTILINE'                   => false,
                     'PERCENTAGE'                  => true,
                     'PREFIX'                      => '',
                     'SUFFIX'                      => ' %',
@@ -676,7 +675,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024,
@@ -693,7 +692,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024,
@@ -710,7 +709,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024 * 1024,
@@ -727,7 +726,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                     ]
                 ]
@@ -760,7 +759,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024,
@@ -777,7 +776,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024,
@@ -794,7 +793,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024 * 1024,
@@ -811,7 +810,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                     ]
                 ]
@@ -844,7 +843,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024,
@@ -861,7 +860,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024,
@@ -878,7 +877,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024 * 1024,
@@ -895,7 +894,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                     ]
                 ]
@@ -928,7 +927,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024,
@@ -945,7 +944,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024,
@@ -962,7 +961,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024 * 1024,
@@ -979,7 +978,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                     ]
                 ]
@@ -1012,7 +1011,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024,
@@ -1029,7 +1028,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024,
@@ -1046,7 +1045,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024 * 1024,
@@ -1063,7 +1062,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                     ]
                 ]
@@ -1096,7 +1095,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024,
@@ -1113,7 +1112,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024,
@@ -1130,7 +1129,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024 * 1024,
@@ -1147,7 +1146,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                     ]
                 ]
@@ -1180,7 +1179,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024,
@@ -1197,7 +1196,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024,
@@ -1214,7 +1213,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024 * 1024,
@@ -1231,7 +1230,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                     ]
                 ]
@@ -1264,7 +1263,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024,
@@ -1281,7 +1280,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024,
@@ -1298,7 +1297,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024 * 1024,
@@ -1315,7 +1314,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                     ]
                 ]
@@ -1348,7 +1347,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024,
@@ -1365,7 +1364,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024,
@@ -1382,7 +1381,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024 * 1024,
@@ -1399,7 +1398,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                     ]
                 ]
@@ -1432,7 +1431,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024,
@@ -1449,7 +1448,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024,
@@ -1466,7 +1465,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                         [
                             'IntervalMinValue' => 1024 * 1024 * 1024,
@@ -1483,7 +1482,7 @@ namespace TpLink\Components
                             'IconActive'       => false,
                             'IconValue'        => '',
                             'ColorActive'      => false,
-                            'Color'            => -1
+                            'ColorValue'       => -1
                         ],
                     ]
                 ]

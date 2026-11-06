@@ -13,7 +13,7 @@ require_once dirname(__DIR__) . '/libs/TapoLib.php';
  * @copyright     2024-2026 Michael Tröger
  * @license       Custom Non-Commercial Share-Alike License (see LICENSE)
  *
- * @version       2.23
+ * @version       2.24
  * @method bool SendDebug(string $Message, mixed $Data, int $Format)
  *
  */

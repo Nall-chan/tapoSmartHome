@@ -10,7 +10,7 @@ declare(strict_types=1);
  * @copyright     2024-2026 Michael Tröger
  * @license       Custom Non-Commercial Share-Alike License (see LICENSE)
  *
- * @version       2.23
+ * @version       2.24
  */
 
 namespace {
@@ -35,7 +35,7 @@ namespace TpLink
      * @copyright     2024-2026 Michael Tröger
      * @license       Custom Non-Commercial Share-Alike License (see LICENSE)
      *
-     * @version       2.23
+     * @version       2.24
      *
      * @property string $terminalUUID
      * @property string $cookie
@@ -116,7 +116,7 @@ namespace TpLink
             // Prüfe Version diese Modul-Instanz
             $j = json_decode($JSONData);
             if (isset($j->configuration->{\TpLink\Property::EncryptType})) {
-                return $JSONData;
+                return '';
             }
             $this->LogMessage('Migrate Protocol and EncryptType', KL_NOTIFY);
             $j->configuration->{\TpLink\Property::EncryptType} = $j->configuration->{\TpLink\Property::Protocol};

@@ -211,6 +211,10 @@ Hier melden für die integration von weiteren Geräten:
 
 ## 2. Changelog
 
+**Version 2.24:**  
+
+- Darstellungen der Statusvariablen korrigiert: Parameter, die die jeweilige Darstellung nicht kennt, wurden entfernt und Parameternamen angepasst (z. B. `ColorValue` in den Intervallen der Wertanzeige).  
+
 **Version 2.23:**
 
 > [!IMPORTANT]

@@ -12,7 +12,7 @@ require_once dirname(__DIR__) . '/Tapo Light Color/module.php';
  * @copyright     2024-2026 Michael Tröger
  * @license       Custom Non-Commercial Share-Alike License (see LICENSE)
  *
- * @version       2.23
+ * @version       2.24
  *
  * @property array $LastEffect
  */
