@@ -10,7 +10,7 @@ require_once dirname(__DIR__) . '/libs/VariableIdent.php';
  * TapoHubDevice Klasse für die Anbindung von TP-Link tapo Geräte welche mit Hubs verbunden werden.
  * Erweitert IPSModule.
  *
- * @author        Michael Tröger <micha@nall-chan.net>
+ * @author        Michael Tröger <nall4chan@gmail.com>
  * @copyright     2024-2026 Michael Tröger
  * @license       Custom Non-Commercial Share-Alike License (see LICENSE)
  *

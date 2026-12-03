@@ -8,7 +8,7 @@ require_once dirname(__DIR__) . '/Tapo Light/module.php';
  * TapoLightColor Klasse für die Anbindung von mehrfarbigen WiFi Bulbs & Strips.
  * Erweitert TapoLight.
  *
- * @author        Michael Tröger <micha@nall-chan.net>
+ * @author        Michael Tröger <nall4chan@gmail.com>
  * @copyright     2024-2026 Michael Tröger
  * @license       Custom Non-Commercial Share-Alike License (see LICENSE)
  *

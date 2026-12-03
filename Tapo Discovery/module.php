@@ -9,7 +9,7 @@ require_once dirname(__DIR__) . '/libs/TapoLib.php';
  * TapoDiscovery
  * TapoDiscovery Klasse für das auffinden von Geräten im Netzwerk.
  *
- * @author        Michael Tröger <micha@nall-chan.net>
+ * @author        Michael Tröger <nall4chan@gmail.com>
  * @copyright     2024-2026 Michael Tröger
  * @license       Custom Non-Commercial Share-Alike License (see LICENSE)
  *
